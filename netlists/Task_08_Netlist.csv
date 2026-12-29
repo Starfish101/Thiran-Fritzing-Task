@@ -1,0 +1,36 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+VBAT,BAT1 (Battery Pack),+,BUCK1 (LM2596),IN+,POWER,Guide p4,High-current battery
+4V_GSM,BUCK1 (LM2596),OUT+,GSM1 (SIM800L),VCC,POWER,Guide p4,4.0V 2A burst supply
+4V_GSM,BUCK1 (LM2596),OUT+,C1 (1000uF Cap),+,POWER,Guide p4,Burst decoupling
+4V_GSM,BUCK1 (LM2596),OUT+,C2 (100nF Cap),pin0,POWER,Guide p4,HF decoupling
+5V,U1 (Arduino Mega 2560),5V,GPS1 (NEO-6M),VCC,POWER,Guide p4,
+5V,U1 (Arduino Mega 2560),5V,MPU1 (MPU6050),VCC,POWER,Guide p4,
+5V,U1 (Arduino Mega 2560),5V,OLED1 (SSD1306),VCC,POWER,Guide p4,
+5V,U1 (Arduino Mega 2560),5V,BUZ1 (Buzzer),pos,POWER,Guide p4,
+5V,U1 (Arduino Mega 2560),5V,LLC1 (Logic Level Conv),HV,POWER,Guide p4,5V reference
+3V3,U1 (Arduino Mega 2560),3.3V,LLC1 (Logic Level Conv),LV,POWER,Guide p4,3.3V reference
+GPS_TX,GPS1 (NEO-6M),TX,U1 (Arduino Mega 2560),D19/RX1,UART,Task_08.ino Serial1,
+GPS_RX_5V,U1 (Arduino Mega 2560),D18/TX1,LLC1 (Logic Level Conv),TX1_HV,UART,Guide p4,Level-shifted
+GPS_RX_3V,LLC1 (Logic Level Conv),TX1_LV,GPS1 (NEO-6M),RX,UART,Guide p4,
+GSM_TX,GSM1 (SIM800L),TXD,U1 (Arduino Mega 2560),D17/RX2,UART,Task_08.ino Serial2,
+GSM_RX_5V,U1 (Arduino Mega 2560),D16/TX2,LLC1 (Logic Level Conv),TX2_HV,UART,Guide p4,Level-shifted
+GSM_RX_3V,LLC1 (Logic Level Conv),TX2_LV,GSM1 (SIM800L),RXD,UART,Guide p4,
+I2C_SDA,U1 (Arduino Mega 2560),D20/SDA,OLED1 (SSD1306),SDA,I2C,Guide p4,0x3C
+I2C_SDA,U1 (Arduino Mega 2560),D20/SDA,MPU1 (MPU6050),SDA,I2C,Guide p4,0x68 (not read in sketch)
+I2C_SCL,U1 (Arduino Mega 2560),D21/SCL,OLED1 (SSD1306),SCL,I2C,Guide p4,0x3C
+I2C_SCL,U1 (Arduino Mega 2560),D21/SCL,MPU1 (MPU6050),SCL,I2C,Guide p4,0x68 (not read in sketch)
+SOS_BTN,U1 (Arduino Mega 2560),D22,BTN_SOS,pin0,SIGNAL,Task_08.ino SOS_PIN=22,INPUT_PULLUP
+BUZ_SIG,U1 (Arduino Mega 2560),D23,R1 (1k Base),pin0,SIGNAL,Task_08.ino BUZZER_PIN=23,Transistor driver
+BUZ_BASE,R1 (1k Base),pin1,Q1 (NPN 2N2222),B,SIGNAL,Guide p4,
+BUZ_SW,BUZ1 (Buzzer),neg,Q1 (NPN 2N2222),C,SIGNAL,Guide p4,
+GND,BAT1 (Battery Pack),-,BUCK1 (LM2596),IN-,GROUND,Guide p4,Common GND
+GND,BUCK1 (LM2596),OUT-,GSM1 (SIM800L),GND,GROUND,Guide p4,Common GND
+GND,C1 (1000uF Cap),-,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,C2 (100nF Cap),pin1,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,GSM1 (SIM800L),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,GPS1 (NEO-6M),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,MPU1 (MPU6050),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,OLED1 (SSD1306),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,LLC1 (Logic Level Conv),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,BTN_SOS,pin1,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,
+GND,Q1 (NPN 2N2222),E,U1 (Arduino Mega 2560),GND,GROUND,Guide p4,

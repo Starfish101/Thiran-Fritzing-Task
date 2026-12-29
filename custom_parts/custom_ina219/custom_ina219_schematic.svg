@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.2000in" height="0.9500in" viewBox="0 0 108.00 85.50">
+  <g id="schematic">
+    <rect x="10" y="10" width="88.00" height="65.50" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    <text x="54.00" y="42.75" font-family="Arial, sans-serif" font-size="7" fill="#000000" text-anchor="middle">INA219</text>
+    <circle id="connector0pin" cx="6.00" cy="29.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector1pin" cx="6.00" cy="38.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector2pin" cx="6.00" cy="47.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector3pin" cx="6.00" cy="56.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector4pin" cx="102.00" cy="38.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector5pin" cx="102.00" cy="47.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+  </g></svg>

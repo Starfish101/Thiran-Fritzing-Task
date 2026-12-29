@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.2000in" height="0.7000in" viewBox="0 0 108.00 63.00">
+  <g id="breadboard">
+    <rect x="2" y="2" width="104.00" height="59.00" rx="4" ry="4" fill="#4a2c10" stroke="#101820" stroke-width="1.5"/>
+    <rect x="8" y="8" width="92.00" height="47.00" rx="2" ry="2" fill="#8a5420" opacity="0.35"/>
+    <text x="54.00" y="29.50" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">DC Load Supply</text>
+    <text x="54.00" y="39.50" font-family="Arial, sans-serif" font-size="5.5" fill="#d0e0f0" text-anchor="middle">Low-V DC</text>
+    <circle id="connector0pin" cx="102.00" cy="27.00" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="96.50" y="29.00" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">V+</text>
+    <circle id="connector1pin" cx="102.00" cy="36.00" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="96.50" y="38.00" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">V-</text>
+  </g>
+</svg>

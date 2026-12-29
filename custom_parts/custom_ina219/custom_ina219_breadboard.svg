@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.2000in" height="0.9500in" viewBox="0 0 108.00 85.50">
+  <g id="breadboard">
+    <rect x="2" y="2" width="104.00" height="81.50" rx="4" ry="4" fill="#1f4e79" stroke="#101820" stroke-width="1.5"/>
+    <rect x="8" y="8" width="92.00" height="69.50" rx="2" ry="2" fill="#3a7ca5" opacity="0.35"/>
+    <text x="54.00" y="40.75" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">INA219</text>
+    <text x="54.00" y="50.75" font-family="Arial, sans-serif" font-size="5.5" fill="#d0e0f0" text-anchor="middle">I2C Shunt</text>
+    <circle id="connector0pin" cx="6.00" cy="29.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="31.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">VCC</text>
+    <circle id="connector1pin" cx="6.00" cy="38.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="40.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GND</text>
+    <circle id="connector2pin" cx="6.00" cy="47.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="49.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">SCL</text>
+    <circle id="connector3pin" cx="6.00" cy="56.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="58.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">SDA</text>
+    <circle id="connector4pin" cx="102.00" cy="38.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="96.50" y="40.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">VIN+</text>
+    <circle id="connector5pin" cx="102.00" cy="47.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="96.50" y="49.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">VIN-</text>
+  </g>
+</svg>

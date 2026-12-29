@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.5500in" height="1.1000in" viewBox="0 0 139.50 99.00">
+  <g id="schematic">
+    <rect x="10" y="10" width="119.50" height="79.00" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    <text x="69.75" y="49.50" font-family="Arial, sans-serif" font-size="7" fill="#000000" text-anchor="middle">Solar Controller</text>
+    <circle id="connector0pin" cx="6.00" cy="36.00" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector1pin" cx="6.00" cy="45.00" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector2pin" cx="6.00" cy="54.00" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector3pin" cx="6.00" cy="63.00" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector4pin" cx="133.50" cy="45.00" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector5pin" cx="133.50" cy="54.00" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+  </g></svg>

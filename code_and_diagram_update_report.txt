@@ -1,0 +1,41 @@
+Fritzing 10-project update report
+=================================
+
+Changes made in this pass
+-------------------------
+1. Task 8 (GPS/GSM): implemented MPU6050 wake-up and accelerometer register reads at 2 Hz, matching the existing I2C wiring/netlist. Added OLED status and serial diagnostics. GPS remains on Serial1 and SIM800L remains on Serial2.
+2. Task 10: renamed the embedded sketch from Task_11.ino to Task_10.ino to match the project name. Code content otherwise preserved.
+3. Preserved all existing native Fritzing components, custom parts, connections, orthogonal wire geometry, and red/black/blue wire colour coding.
+
+Automated checks
+----------------
+- Outer ZIP and all nested .fzz archives: readable.
+- Fritzing XML: parsed for every project.
+- Breadboard wire geometry: all segments horizontal or vertical (no diagonal segments).
+- Wire endpoint references: reciprocal graph check passed for every project.
+- Embedded Arduino sketches: balanced delimiter check passed.
+- Task 9 retains separate Transmitter.ino and Receiver.ino sketches.
+
+Important limits / required hardware verification
+-------------------------------------------------
+- This environment does not have the Arduino board packages and third-party libraries required to run a genuine Arduino IDE/CLI compile for all target boards. A delimiter check is not a compiler pass.
+- Task 8 now contains MPU6050 code, but the GPS, GSM, OLED and MPU6050 modules must be tested with the actual board, wiring, supply and library versions. Replace PHONE_NUMBER before use.
+- Task 4 uses UNO D0/D1 for LEDs/buzzer as defined by the supplied code/netlist; disconnect those peripherals while uploading, or redesign the pin allocation with an I/O expander.
+- Task 8 SIM800L requires a suitable high-current supply and level shifting as specified in the design notes.
+- Task 10 INA219 modules must be configured to distinct I2C addresses 0x40 and 0x41.
+- Task 5 motor current must be checked against the L298N ratings.
+- Custom Fritzing parts are approximate breadboard representations, not manufacturer-verified PCB footprints.
+- Wire crossing/clearance and visual appearance should be inspected in Fritzing 0.9.4b; XML checks cannot prove a visually clean layout or electrical behavior on hardware.
+
+Per-project summary
+-------------------
+Task_01_Smart_Home_Automation.fzz: 51 wires; colours {'#ff0000': 19, '#000000': 14, '#0000ff': 18}; sketches {'Task_01.ino': True}; reciprocal-link errors 0.
+Task_02_Automatic_Vehicle_Parking.fzz: 62 wires; colours {'#ff0000': 14, '#000000': 16, '#0000ff': 32}; sketches {'Task_02.ino': True}; reciprocal-link errors 0.
+Task_03_Smart_Agriculture.fzz: 61 wires; colours {'#ff0000': 17, '#000000': 20, '#0000ff': 24}; sketches {'Task_03.ino': True}; reciprocal-link errors 0.
+Task_04_RFID_Door_Security.fzz: 90 wires; colours {'#0000ff': 70, '#ff0000': 8, '#000000': 12}; sketches {'Task_04.ino': True}; reciprocal-link errors 0.
+Task_05_Obstacle_Avoiding_Robot.fzz: 103 wires; colours {'#0000ff': 81, '#000000': 14, '#ff0000': 8}; sketches {'Task_05.ino': True}; reciprocal-link errors 0.
+Task_06_Solar_Tracking.fzz: 78 wires; colours {'#0000ff': 52, '#ff0000': 12, '#000000': 14}; sketches {'Task_06.ino': True}; reciprocal-link errors 0.
+Task_07_Industrial_Safety.fzz: 79 wires; colours {'#ff0000': 23, '#000000': 26, '#0000ff': 30}; sketches {'Task_07.ino': True}; reciprocal-link errors 0.
+Task_08_GPS_GSM_Tracking.fzz: 70 wires; colours {'#0000ff': 52, '#ff0000': 8, '#000000': 10}; sketches {'Task_08.ino': True}; reciprocal-link errors 0.
+Task_09_CAN_Bus_Monitoring.fzz: 89 wires; colours {'#ff0000': 12, '#000000': 12, '#0000ff': 65}; sketches {'Transmitter.ino': True, 'Receiver.ino': True}; reciprocal-link errors 0.
+Task_10_Smart_Energy_Management.fzz: 108 wires; colours {'#ff0000': 34, '#000000': 32, '#0000ff': 42}; sketches {'Task_10.ino': True}; reciprocal-link errors 0.

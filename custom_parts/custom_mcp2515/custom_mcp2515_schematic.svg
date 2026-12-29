@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.4000in" height="1.2500in" viewBox="0 0 126.00 112.50">
+  <g id="schematic">
+    <rect x="10" y="10" width="106.00" height="92.50" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    <text x="63.00" y="56.25" font-family="Arial, sans-serif" font-size="7" fill="#000000" text-anchor="middle">MCP2515 CAN</text>
+    <circle id="connector0pin" cx="6.00" cy="29.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector1pin" cx="6.00" cy="38.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector2pin" cx="6.00" cy="47.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector3pin" cx="6.00" cy="56.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector4pin" cx="6.00" cy="65.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector5pin" cx="6.00" cy="74.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector6pin" cx="6.00" cy="83.25" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector7pin" cx="120.00" cy="51.75" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle id="connector8pin" cx="120.00" cy="60.75" r="2" fill="none" stroke="#000000" stroke-width="1"/>
+  </g></svg>

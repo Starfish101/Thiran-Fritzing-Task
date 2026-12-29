@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0.9500in" height="0.7500in" viewBox="0 0 85.50 67.50">
+  <g id="breadboard">
+    <rect x="2" y="2" width="81.50" height="63.50" rx="4" ry="4" fill="#1b4f72" stroke="#101820" stroke-width="1.5"/>
+    <rect x="8" y="8" width="69.50" height="51.50" rx="2" ry="2" fill="#2e86c1" opacity="0.35"/>
+    <text x="42.75" y="31.75" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">10k Pot</text>
+    <text x="42.75" y="41.75" font-family="Arial, sans-serif" font-size="5.5" fill="#d0e0f0" text-anchor="middle">Analog A0</text>
+    <circle id="connector0pin" cx="33.75" cy="61.50" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="33.75" y="56.00" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="middle">leg1</text>
+    <circle id="connector1pin" cx="42.75" cy="61.50" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="42.75" y="56.00" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="middle">wiper</text>
+    <circle id="connector2pin" cx="51.75" cy="61.50" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="51.75" y="56.00" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="middle">leg2</text>
+  </g>
+</svg>

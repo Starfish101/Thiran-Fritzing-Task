@@ -1,0 +1,53 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+VBAT,BAT1 (Battery Pack),+,DRV1 (L298N),VMS,POWER,Guide p2,Motor battery supply
+VBAT,BAT1 (Battery Pack),+,REG1 (5V Regulator),IN,POWER,Guide p3,Regulator input
+5V_REG,REG1 (5V Regulator),OUT,SRV1 (SG90),VCC,POWER,Guide p3,External 5V for servo
+5V_REG,REG1 (5V Regulator),OUT,U1 (Arduino Mega 2560),5V,POWER,Guide p3,5V regulated rail
+5V_REG,REG1 (5V Regulator),OUT,US_F (HC-SR04),VCC,POWER,Guide p2,
+5V_REG,REG1 (5V Regulator),OUT,US_L (HC-SR04),VCC,POWER,Guide p2,
+5V_REG,REG1 (5V Regulator),OUT,US_R (HC-SR04),VCC,POWER,Guide p2,
+5V_REG,REG1 (5V Regulator),OUT,IR_L,VCC,POWER,Guide p2,
+5V_REG,REG1 (5V Regulator),OUT,IR_R,VCC,POWER,Guide p2,
+5V_REG,REG1 (5V Regulator),OUT,MPU1 (MPU6050),VCC,POWER,Guide p3,
+5V_REG,REG1 (5V Regulator),OUT,BT1 (HC-05),VCC,POWER,Guide p3,
+L298_ENA,U1 (Arduino Mega 2560),D5,DRV1 (L298N),ENA,PWM,Task_05.ino ENA=5,
+L298_IN1,U1 (Arduino Mega 2560),D22,DRV1 (L298N),IN1,SIGNAL,Task_05.ino IN1=22,
+L298_IN2,U1 (Arduino Mega 2560),D23,DRV1 (L298N),IN2,SIGNAL,Task_05.ino IN2=23,
+L298_ENB,U1 (Arduino Mega 2560),D6,DRV1 (L298N),ENB,PWM,Task_05.ino ENB=6,
+L298_IN3,U1 (Arduino Mega 2560),D24,DRV1 (L298N),IN3,SIGNAL,Task_05.ino IN3=24,
+L298_IN4,U1 (Arduino Mega 2560),D25,DRV1 (L298N),IN4,SIGNAL,Task_05.ino IN4=25,
+MOT_L+,DRV1 (L298N),OUT1,M1 (Left Front),pin0,MOTOR,Guide p2,Parallel left motors
+MOT_L+,DRV1 (L298N),OUT1,M2 (Left Rear),pin0,MOTOR,Guide p2,Parallel left motors
+MOT_L-,DRV1 (L298N),OUT2,M1 (Left Front),pin1,MOTOR,Guide p2,
+MOT_L-,DRV1 (L298N),OUT2,M2 (Left Rear),pin1,MOTOR,Guide p2,
+MOT_R+,DRV1 (L298N),OUT3,M3 (Right Front),pin0,MOTOR,Guide p2,Parallel right motors
+MOT_R+,DRV1 (L298N),OUT3,M4 (Right Rear),pin0,MOTOR,Guide p2,Parallel right motors
+MOT_R-,DRV1 (L298N),OUT4,M3 (Right Front),pin1,MOTOR,Guide p2,
+MOT_R-,DRV1 (L298N),OUT4,M4 (Right Rear),pin1,MOTOR,Guide p2,
+USF_TRIG,U1 (Arduino Mega 2560),D30,US_F (HC-SR04),TRIG,SIGNAL,Task_05.ino TRIG_F=30,
+USF_ECHO,US_F (HC-SR04),ECHO,U1 (Arduino Mega 2560),D31,SIGNAL,Task_05.ino ECHO_F=31,
+USL_TRIG,U1 (Arduino Mega 2560),D32,US_L (HC-SR04),TRIG,SIGNAL,Task_05.ino TRIG_L=32,
+USL_ECHO,US_L (HC-SR04),ECHO,U1 (Arduino Mega 2560),D33,SIGNAL,Task_05.ino ECHO_L=33,
+USR_TRIG,U1 (Arduino Mega 2560),D34,US_R (HC-SR04),TRIG,SIGNAL,Task_05.ino TRIG_R=34,
+USR_ECHO,US_R (HC-SR04),ECHO,U1 (Arduino Mega 2560),D35,SIGNAL,Task_05.ino ECHO_R=35,
+IR_L_SIG,IR_L,OUT,U1 (Arduino Mega 2560),D36,SIGNAL,Task_05.ino IR_L=36,
+IR_R_SIG,IR_R,OUT,U1 (Arduino Mega 2560),D37,SIGNAL,Task_05.ino IR_R=37,
+SRV_SIG,U1 (Arduino Mega 2560),D9,SRV1 (SG90),PULSE,PWM,Task_05.ino SERVO_PIN=9,
+I2C_SDA,U1 (Arduino Mega 2560),D20/SDA,MPU1 (MPU6050),SDA,I2C,Guide p3,0x68
+I2C_SCL,U1 (Arduino Mega 2560),D21/SCL,MPU1 (MPU6050),SCL,I2C,Guide p3,0x68
+BT_TX,BT1 (HC-05),TXD,U1 (Arduino Mega 2560),D19/RX1,UART,Guide p3,
+BT_RX_5V,U1 (Arduino Mega 2560),D18/TX1,R1 (1k Divider Top),pin0,UART,Guide p3,5V->3.3V divider
+BT_RX_3V,R1 (1k Divider Top),pin1,BT1 (HC-05),RXD,UART,Guide p3,3.3V RXD
+BT_RX_3V,R1 (1k Divider Top),pin1,R2 (2k Divider Bot),pin0,UART,Guide p3,
+GND,R2 (2k Divider Bot),pin1,U1 (Arduino Mega 2560),GND,GROUND,Guide p3,
+GND,BAT1 (Battery Pack),-,DRV1 (L298N),GND,GROUND,Guide p2,Common GND
+GND,DRV1 (L298N),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p2,Common GND
+GND,REG1 (5V Regulator),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p3,
+GND,SRV1 (SG90),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p3,
+GND,US_F (HC-SR04),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p2,
+GND,US_L (HC-SR04),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p2,
+GND,US_R (HC-SR04),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p2,
+GND,IR_L,GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p2,
+GND,IR_R,GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p2,
+GND,MPU1 (MPU6050),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p3,
+GND,BT1 (HC-05),GND,U1 (Arduino Mega 2560),GND,GROUND,Guide p3,

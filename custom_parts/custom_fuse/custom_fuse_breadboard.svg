@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0.8500in" height="0.5000in" viewBox="0 0 76.50 45.00">
+  <g id="breadboard">
+    <rect x="2" y="2" width="72.50" height="41.00" rx="4" ry="4" fill="#5b2c6f" stroke="#101820" stroke-width="1.5"/>
+    <rect x="8" y="8" width="60.50" height="29.00" rx="2" ry="2" fill="#8e44ad" opacity="0.35"/>
+    <text x="38.25" y="20.50" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Fuse</text>
+    <text x="38.25" y="30.50" font-family="Arial, sans-serif" font-size="5.5" fill="#d0e0f0" text-anchor="middle">Protection</text>
+    <circle id="connector0pin" cx="6.00" cy="22.50" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="24.50" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">pin0</text>
+    <circle id="connector1pin" cx="70.50" cy="22.50" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="65.00" y="24.50" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">pin1</text>
+  </g>
+</svg>

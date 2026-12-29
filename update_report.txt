@@ -1,0 +1,23 @@
+Fritzing project update report
+==============================
+
+Updated all 10 native .fzz projects in this archive.
+
+Changes:
+- Recoloured breadboard wires using connector pin labels: positive supply = red (#ff0000), ground/negative = black (#000000), other connections = blue (#0000ff).
+- Converted every diagonal breadboard wire into two orthogonal wire segments joined at a 90-degree bend.
+- Preserved existing part instances and their embedded Arduino sketch files.
+- Original source archive was not overwritten.
+
+Structural validation:
+- Outer ZIP integrity test: passed.
+- All 10 nested .fzz archives opened successfully.
+- All 10 sketch XML files parsed successfully.
+- All breadboard wire segments are horizontal or vertical (zero diagonal segments found).
+- All wire endpoint connections checked for reciprocal references: zero errors.
+
+Important limitation:
+- These are structural/XML checks, not a live GUI inspection in Fritzing 0.9.4b.
+- Orthogonal routing is applied with one elbow per originally diagonal wire; visual crossings or tight clearances may still need manual adjustment after opening each project in Fritzing.
+- Wire colours are inferred from connected part-pin labels; review unusual power/load nets where the pin labels are ambiguous.
+- Existing circuit design and hardware caveats in open_questions.md remain unchanged.

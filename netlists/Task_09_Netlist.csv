@@ -1,0 +1,47 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+5V_TX,U1 (Arduino UNO #1 TX),5V,CAN1 (MCP2515 #1),VCC,POWER,Guide p4,8MHz crystal
+5V_TX,U1 (Arduino UNO #1 TX),5V,TEMP1 (DS18B20),VDD,POWER,Guide p4,
+5V_TX,U1 (Arduino UNO #1 TX),5V,R1 (4.7k Pull-up),pin0,POWER,Guide p4,
+5V_TX,U1 (Arduino UNO #1 TX),5V,HALL1 (Hall Sensor),VCC,POWER,Guide p4,
+5V_TX,U1 (Arduino UNO #1 TX),5V,POT1 (Potentiometer),leg1,POWER,Guide p4,
+CAN1_CS,U1 (Arduino UNO #1 TX),D10,CAN1 (MCP2515 #1),CS,SPI,Transmitter.ino CAN_CS=10,
+CAN1_MOSI,U1 (Arduino UNO #1 TX),D11,CAN1 (MCP2515 #1),MOSI,SPI,Guide p4,
+CAN1_MISO,CAN1 (MCP2515 #1),MISO,U1 (Arduino UNO #1 TX),D12,SPI,Guide p4,
+CAN1_SCK,U1 (Arduino UNO #1 TX),D13,CAN1 (MCP2515 #1),SCK,SPI,Guide p4,
+DS18_DATA,U1 (Arduino UNO #1 TX),D3,TEMP1 (DS18B20),DATA,SIGNAL,Transmitter.ino ONE_WIRE_PIN=3,
+DS18_DATA,TEMP1 (DS18B20),DATA,R1 (4.7k Pull-up),pin1,SIGNAL,Guide p4,
+HALL_OUT,HALL1 (Hall Sensor),OUT,U1 (Arduino UNO #1 TX),D2,SIGNAL,Transmitter.ino HALL_PIN=2,
+POT_WIPER,POT1 (Potentiometer),wiper,U1 (Arduino UNO #1 TX),A0,ANALOG,Transmitter.ino POT_PIN=A0,
+CANH,CAN1 (MCP2515 #1),CANH,CAN2 (MCP2515 #2),CANH,CAN_BUS,Guide p4,500kbps
+CANL,CAN1 (MCP2515 #1),CANL,CAN2 (MCP2515 #2),CANL,CAN_BUS,Guide p4,500kbps
+CANH,CAN1 (MCP2515 #1),CANH,R_TERM1 (120 Ohm),pin0,CAN_BUS,Guide p4,Bus end 1 terminator
+CANL,CAN1 (MCP2515 #1),CANL,R_TERM1 (120 Ohm),pin1,CAN_BUS,Guide p4,
+CANH,CAN2 (MCP2515 #2),CANH,R_TERM2 (120 Ohm),pin0,CAN_BUS,Guide p4,Bus end 2 terminator
+CANL,CAN2 (MCP2515 #2),CANL,R_TERM2 (120 Ohm),pin1,CAN_BUS,Guide p4,
+5V_RX,U2 (Arduino UNO #2 RX),5V,CAN2 (MCP2515 #2),VCC,POWER,Guide p4,8MHz crystal
+5V_RX,U2 (Arduino UNO #2 RX),5V,LCD1 (16x2 I2C),VCC,POWER,Guide p4,0x27
+CAN2_CS,U2 (Arduino UNO #2 RX),D10,CAN2 (MCP2515 #2),CS,SPI,Receiver.ino CAN_CS=10,
+CAN2_MOSI,U2 (Arduino UNO #2 RX),D11,CAN2 (MCP2515 #2),MOSI,SPI,Guide p4,
+CAN2_MISO,CAN2 (MCP2515 #2),MISO,U2 (Arduino UNO #2 RX),D12,SPI,Guide p4,
+CAN2_SCK,U2 (Arduino UNO #2 RX),D13,CAN2 (MCP2515 #2),SCK,SPI,Guide p4,
+CAN2_INT,CAN2 (MCP2515 #2),INT,U2 (Arduino UNO #2 RX),D2,SIGNAL,Guide p4,
+I2C_SDA,U2 (Arduino UNO #2 RX),A4,LCD1 (16x2 I2C),SDA,I2C,Guide p4,
+I2C_SCL,U2 (Arduino UNO #2 RX),A5,LCD1 (16x2 I2C),SCL,I2C,Guide p4,
+BUZ_SIG,U2 (Arduino UNO #2 RX),D3,BUZ1 (Buzzer),pos,SIGNAL,Receiver.ino BUZZER=3,
+LED_R_SIG,U2 (Arduino UNO #2 RX),D4,R2 (220 Ohm),pin0,SIGNAL,Receiver.ino RED_LED=4,
+LED_R_A,R2 (220 Ohm),pin1,LED_R,anode,SIGNAL,Guide p4,
+LED_Y_SIG,U2 (Arduino UNO #2 RX),D5,R3 (220 Ohm),pin0,SIGNAL,Receiver.ino YELLOW_LED=5,
+LED_Y_A,R3 (220 Ohm),pin1,LED_Y,anode,SIGNAL,Guide p4,
+LED_G_SIG,U2 (Arduino UNO #2 RX),D6,R4 (220 Ohm),pin0,SIGNAL,Receiver.ino GREEN_LED=6,
+LED_G_A,R4 (220 Ohm),pin1,LED_G,anode,SIGNAL,Guide p4,
+GND,U1 (Arduino UNO #1 TX),GND,U2 (Arduino UNO #2 RX),GND,GROUND,Guide p4,Common reference GND
+GND,CAN1 (MCP2515 #1),GND,U1 (Arduino UNO #1 TX),GND,GROUND,Guide p4,
+GND,TEMP1 (DS18B20),GND,U1 (Arduino UNO #1 TX),GND,GROUND,Guide p4,
+GND,HALL1 (Hall Sensor),GND,U1 (Arduino UNO #1 TX),GND,GROUND,Guide p4,
+GND,POT1 (Potentiometer),leg2,U1 (Arduino UNO #1 TX),GND,GROUND,Guide p4,
+GND,CAN2 (MCP2515 #2),GND,U2 (Arduino UNO #2 RX),GND,GROUND,Guide p4,
+GND,LCD1 (16x2 I2C),GND,U2 (Arduino UNO #2 RX),GND,GROUND,Guide p4,
+GND,BUZ1 (Buzzer),neg,U2 (Arduino UNO #2 RX),GND,GROUND,Guide p4,
+GND,LED_R,cathode,U2 (Arduino UNO #2 RX),GND,GROUND,Guide p4,
+GND,LED_Y,cathode,U2 (Arduino UNO #2 RX),GND,GROUND,Guide p4,
+GND,LED_G,cathode,U2 (Arduino UNO #2 RX),GND,GROUND,Guide p4,

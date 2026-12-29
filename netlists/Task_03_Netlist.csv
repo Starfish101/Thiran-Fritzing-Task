@@ -1,0 +1,32 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+3V3,U1 (ESP32 DevKit V1),3V3,MOIST1 (Soil Moisture),VCC,POWER,Guide p2,3.3V-safe
+3V3,U1 (ESP32 DevKit V1),3V3,DHT1 (DHT22),VCC,POWER,Guide p2,
+3V3,U1 (ESP32 DevKit V1),3V3,R1 (10k Pull-up),pin0,POWER,Guide p2,
+3V3,U1 (ESP32 DevKit V1),3V3,RAIN1 (YL-83),VCC,POWER,Guide p2,3.3V logic
+3V3,U1 (ESP32 DevKit V1),3V3,OLED1 (SSD1306),VCC,POWER,Guide p2,I2C 0x3C
+MOIST_AO,MOIST1 (Soil Moisture),AO,U1 (ESP32 DevKit V1),GPIO34,ANALOG,Task_03.ino MOISTURE_PIN 34,
+DHT_DATA,DHT1 (DHT22),DATA,U1 (ESP32 DevKit V1),GPIO4,SIGNAL,Task_03.ino DHTPIN 4,
+DHT_DATA,DHT1 (DHT22),DATA,R1 (10k Pull-up),pin1,SIGNAL,Guide p2,
+RAIN_DO,RAIN1 (YL-83),DO,U1 (ESP32 DevKit V1),GPIO27,SIGNAL,Task_03.ino RAIN_PIN 27,
+5V_SYS,PS1 (5V Supply),V+,PH1 (pH Sensor),VCC,POWER,Guide p2,5V sensor supply
+5V_SYS,PS1 (5V Supply),V+,REL1 (Relay Module),VCC,POWER,Guide p2,5V relay supply
+5V_SYS,PS1 (5V Supply),V+,U1 (ESP32 DevKit V1),VIN,POWER,Guide p2,
+PH_RAW,PH1 (pH Sensor),AO,R2 (10k Divider Top),pin0,ANALOG,Guide p2,5V-to-3.3V divider
+PH_ADC,R2 (10k Divider Top),pin1,U1 (ESP32 DevKit V1),GPIO35,ANALOG,Task_03.ino PH_PIN 35,<=3.3V at ESP32 ADC
+PH_ADC,R2 (10k Divider Top),pin1,R3 (20k Divider Bot),pin0,ANALOG,Guide p2,
+GND,R3 (20k Divider Bot),pin1,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,
+I2C_SDA,U1 (ESP32 DevKit V1),GPIO21,OLED1 (SSD1306),SDA,I2C,"Task_03.ino Wire.begin(21,22)",
+I2C_SCL,U1 (ESP32 DevKit V1),GPIO22,OLED1 (SSD1306),SCL,I2C,"Task_03.ino Wire.begin(21,22)",
+PUMP_CTRL,U1 (ESP32 DevKit V1),GPIO26,REL1 (Relay Module),IN,SIGNAL,Task_03.ino PUMP_RELAY 26,
+PUMP_V+,PS_PUMP (Pump Supply),V+,REL1 (Relay Module),COM,LOAD_PWR,Guide p2,
+PUMP_SW,REL1 (Relay Module),NO,PUMP1 (Water Pump),V+,LOAD_SW,Guide p2,
+PUMP_SW,PUMP1 (Water Pump),V+,D1 (1N4007 Flyback),CATHODE,LOAD_SW,Guide p2,Flyback diode
+PUMP_GND,PUMP1 (Water Pump),V-,PS_PUMP (Pump Supply),V-,LOAD_GND,Guide p2,
+PUMP_GND,D1 (1N4007 Flyback),ANODE,PS_PUMP (Pump Supply),V-,LOAD_GND,Guide p2,
+GND,PS1 (5V Supply),V-,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,Common GND
+GND,MOIST1 (Soil Moisture),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,
+GND,DHT1 (DHT22),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,
+GND,RAIN1 (YL-83),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,
+GND,PH1 (pH Sensor),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,
+GND,OLED1 (SSD1306),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,
+GND,REL1 (Relay Module),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p2,

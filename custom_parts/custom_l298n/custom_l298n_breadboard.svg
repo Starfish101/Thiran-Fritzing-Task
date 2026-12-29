@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.6000in" height="1.5500in" viewBox="0 0 144.00 139.50">
+  <g id="breadboard">
+    <rect x="2" y="2" width="140.00" height="135.50" rx="4" ry="4" fill="#7b241c" stroke="#101820" stroke-width="1.5"/>
+    <rect x="8" y="8" width="128.00" height="123.50" rx="2" ry="2" fill="#b03a2e" opacity="0.35"/>
+    <text x="72.00" y="67.75" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">L298N Driver</text>
+    <text x="72.00" y="77.75" font-family="Arial, sans-serif" font-size="5.5" fill="#d0e0f0" text-anchor="middle">2A/Ch Max</text>
+    <circle id="connector0pin" cx="6.00" cy="33.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="35.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">VMS</text>
+    <circle id="connector1pin" cx="6.00" cy="42.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="44.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GND</text>
+    <circle id="connector2pin" cx="6.00" cy="51.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="53.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">5V</text>
+    <circle id="connector3pin" cx="6.00" cy="60.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="62.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">ENA</text>
+    <circle id="connector4pin" cx="6.00" cy="69.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="71.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">IN1</text>
+    <circle id="connector5pin" cx="6.00" cy="78.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="80.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">IN2</text>
+    <circle id="connector6pin" cx="6.00" cy="87.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="89.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">IN3</text>
+    <circle id="connector7pin" cx="6.00" cy="96.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="98.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">IN4</text>
+    <circle id="connector8pin" cx="6.00" cy="105.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="107.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">ENB</text>
+    <circle id="connector9pin" cx="138.00" cy="56.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="132.50" y="58.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">OUT1</text>
+    <circle id="connector10pin" cx="138.00" cy="65.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="132.50" y="67.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">OUT2</text>
+    <circle id="connector11pin" cx="138.00" cy="74.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="132.50" y="76.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">OUT3</text>
+    <circle id="connector12pin" cx="138.00" cy="83.25" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="132.50" y="85.25" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">OUT4</text>
+  </g>
+</svg>

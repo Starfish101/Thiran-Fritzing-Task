@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.5500in" height="2.1500in" viewBox="0 0 139.50 193.50">
+  <g id="breadboard">
+    <rect x="2" y="2" width="135.50" height="189.50" rx="4" ry="4" fill="#1e242b" stroke="#101820" stroke-width="1.5"/>
+    <rect x="8" y="8" width="123.50" height="177.50" rx="2" ry="2" fill="#384452" opacity="0.35"/>
+    <text x="69.75" y="94.75" font-family="Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#ffffff" text-anchor="middle">ESP32 DevKit V1</text>
+    <text x="69.75" y="104.75" font-family="Arial, sans-serif" font-size="5.5" fill="#d0e0f0" text-anchor="middle">30-Pin 3.3V Logic</text>
+    <circle id="connector0pin" cx="6.00" cy="33.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="35.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">3V3</text>
+    <circle id="connector1pin" cx="6.00" cy="42.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="44.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">EN</text>
+    <circle id="connector2pin" cx="6.00" cy="51.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="53.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">VP/36</text>
+    <circle id="connector3pin" cx="6.00" cy="60.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="62.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">VN/39</text>
+    <circle id="connector4pin" cx="6.00" cy="69.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="71.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO34</text>
+    <circle id="connector5pin" cx="6.00" cy="78.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="80.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO35</text>
+    <circle id="connector6pin" cx="6.00" cy="87.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="89.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO32</text>
+    <circle id="connector7pin" cx="6.00" cy="96.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="98.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO33</text>
+    <circle id="connector8pin" cx="6.00" cy="105.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="107.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO25</text>
+    <circle id="connector9pin" cx="6.00" cy="114.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="116.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO26</text>
+    <circle id="connector10pin" cx="6.00" cy="123.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="125.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO27</text>
+    <circle id="connector11pin" cx="6.00" cy="132.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="134.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO14</text>
+    <circle id="connector12pin" cx="6.00" cy="141.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="143.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO12</text>
+    <circle id="connector13pin" cx="6.00" cy="150.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="152.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GND</text>
+    <circle id="connector14pin" cx="6.00" cy="159.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="11.50" y="161.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="start">GPIO13</text>
+    <circle id="connector15pin" cx="133.50" cy="33.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="35.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">VIN</text>
+    <circle id="connector16pin" cx="133.50" cy="42.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="44.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GND</text>
+    <circle id="connector17pin" cx="133.50" cy="51.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="53.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO23</text>
+    <circle id="connector18pin" cx="133.50" cy="60.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="62.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO22</text>
+    <circle id="connector19pin" cx="133.50" cy="69.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="71.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">TX0</text>
+    <circle id="connector20pin" cx="133.50" cy="78.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="80.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">RX0</text>
+    <circle id="connector21pin" cx="133.50" cy="87.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="89.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO21</text>
+    <circle id="connector22pin" cx="133.50" cy="96.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="98.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO19</text>
+    <circle id="connector23pin" cx="133.50" cy="105.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="107.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO18</text>
+    <circle id="connector24pin" cx="133.50" cy="114.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="116.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO5</text>
+    <circle id="connector25pin" cx="133.50" cy="123.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="125.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO17</text>
+    <circle id="connector26pin" cx="133.50" cy="132.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="134.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO16</text>
+    <circle id="connector27pin" cx="133.50" cy="141.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="143.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO4</text>
+    <circle id="connector28pin" cx="133.50" cy="150.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="152.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO2</text>
+    <circle id="connector29pin" cx="133.50" cy="159.75" r="2.6" fill="#d4af37" stroke="#222222" stroke-width="0.8"/>
+    <text x="128.00" y="161.75" font-family="Arial, sans-serif" font-size="5.5" fill="#f0f4f8" text-anchor="end">GPIO15</text>
+  </g>
+</svg>

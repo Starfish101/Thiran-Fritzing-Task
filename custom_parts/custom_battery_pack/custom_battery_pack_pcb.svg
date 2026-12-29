@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1.1000in" height="0.7500in" viewBox="0 0 99.00 67.50">
+  <g id="silkscreen">
+    <rect x="2" y="2" width="95.00" height="63.50" fill="none" stroke="#ffffff" stroke-width="1"/>
+  </g>
+  <g id="copper1"><g id="copper0">
+    <circle id="connector0pin" cx="93.00" cy="29.25" r="2.2" fill="none" stroke="#ffbf00" stroke-width="1.2"/>
+    <circle id="connector1pin" cx="93.00" cy="38.25" r="2.2" fill="none" stroke="#ffbf00" stroke-width="1.2"/>
+  </g></g></svg>

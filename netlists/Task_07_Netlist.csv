@@ -1,0 +1,41 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+5V_SYS,PS1 (5V Supply),V+,U1 (ESP32 DevKit V1),VIN,POWER,Guide p3,
+5V_SYS,PS1 (5V Supply),V+,MQ2 (MQ-2 Sensor),VCC,POWER,Guide p3,5V heater
+5V_SYS,PS1 (5V Supply),V+,MQ7 (MQ-7 Sensor),VCC,POWER,Guide p3,5V heater
+5V_SYS,PS1 (5V Supply),V+,REL1 (Relay Module),VCC,POWER,Guide p3,
+5V_SYS,PS1 (5V Supply),V+,BUZ1 (Buzzer),pos,POWER,Guide p3,
+3V3,U1 (ESP32 DevKit V1),3V3,FLAME1 (Flame Sensor),VCC,POWER,Guide p3,
+3V3,U1 (ESP32 DevKit V1),3V3,VIB1 (SW-420),VCC,POWER,Guide p3,
+3V3,U1 (ESP32 DevKit V1),3V3,DHT1 (DHT22),VCC,POWER,Guide p3,
+3V3,U1 (ESP32 DevKit V1),3V3,R5 (10k Pull-up),pin0,POWER,Guide p3,
+3V3,U1 (ESP32 DevKit V1),3V3,OLED1 (SSD1306),VCC,POWER,Guide p3,I2C 0x3C
+MQ2_RAW,MQ2 (MQ-2 Sensor),AO,R1 (10k Divider Top),pin0,ANALOG,Guide p3,Protect ESP32 ADC
+MQ2_ADC,R1 (10k Divider Top),pin1,U1 (ESP32 DevKit V1),GPIO34,ANALOG,Task_07.ino MQ2_PIN=34,<=3.3V
+MQ2_ADC,R1 (10k Divider Top),pin1,R2 (20k Divider Bot),pin0,ANALOG,Guide p3,
+MQ7_RAW,MQ7 (MQ-7 Sensor),AO,R3 (10k Divider Top),pin0,ANALOG,Guide p3,Protect ESP32 ADC
+MQ7_ADC,R3 (10k Divider Top),pin1,U1 (ESP32 DevKit V1),GPIO35,ANALOG,Task_07.ino MQ7_PIN=35,<=3.3V
+MQ7_ADC,R3 (10k Divider Top),pin1,R4 (20k Divider Bot),pin0,ANALOG,Guide p3,
+FLAME_DO,FLAME1 (Flame Sensor),DO,U1 (ESP32 DevKit V1),GPIO27,SIGNAL,Task_07.ino FLAME_PIN=27,
+VIB_DO,VIB1 (SW-420),DO,U1 (ESP32 DevKit V1),GPIO26,SIGNAL,Task_07.ino VIB_PIN=26,
+DHT_DATA,DHT1 (DHT22),DATA,U1 (ESP32 DevKit V1),GPIO4,SIGNAL,Task_07.ino DHTPIN 4,
+DHT_DATA,DHT1 (DHT22),DATA,R5 (10k Pull-up),pin1,SIGNAL,Guide p3,
+I2C_SDA,U1 (ESP32 DevKit V1),GPIO21,OLED1 (SSD1306),SDA,I2C,"Task_07.ino Wire.begin(21,22)",
+I2C_SCL,U1 (ESP32 DevKit V1),GPIO22,OLED1 (SSD1306),SCL,I2C,"Task_07.ino Wire.begin(21,22)",
+BUZ_SIG,U1 (ESP32 DevKit V1),GPIO25,R6 (1k Base),pin0,SIGNAL,Task_07.ino BUZZER_PIN=25,Transistor driver
+BUZ_BASE,R6 (1k Base),pin1,Q1 (NPN 2N2222),B,SIGNAL,Guide p3,
+BUZ_SW,BUZ1 (Buzzer),neg,Q1 (NPN 2N2222),C,SIGNAL,Guide p3,
+RELAY_IN,U1 (ESP32 DevKit V1),GPIO16,REL1 (Relay Module),IN,SIGNAL,Task_07.ino RELAY_PIN=16,
+FAN_V+,PS_LOAD (DC Supply),V+,REL1 (Relay Module),COM,LOAD_PWR,Guide p3,
+FAN_SW,REL1 (Relay Module),NO,FAN1 (Exhaust Fan),V+,LOAD_SW,Guide p3,
+FAN_GND,FAN1 (Exhaust Fan),V-,PS_LOAD (DC Supply),V-,LOAD_GND,Guide p3,
+GND,PS1 (5V Supply),V-,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,Common GND
+GND,R2 (20k Divider Bot),pin1,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,R4 (20k Divider Bot),pin1,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,Q1 (NPN 2N2222),E,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,MQ2 (MQ-2 Sensor),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,MQ7 (MQ-7 Sensor),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,FLAME1 (Flame Sensor),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,VIB1 (SW-420),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,DHT1 (DHT22),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,OLED1 (SSD1306),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,
+GND,REL1 (Relay Module),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p3,

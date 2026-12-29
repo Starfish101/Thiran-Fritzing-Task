@@ -1,0 +1,46 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+3V3,U1 (Arduino UNO R3),3.3V,RFID1 (RC522),3.3V,POWER,Guide p2,RC522 is 3.3V only
+3V3,U1 (Arduino UNO R3),3.3V,LLC1 (Logic Level Conv),LV,POWER,Guide p2,3.3V reference
+5V,U1 (Arduino UNO R3),5V,LLC1 (Logic Level Conv),HV,POWER,Guide p2,5V reference
+5V,U1 (Arduino UNO R3),5V,FP1 (Fingerprint),VCC,POWER,Guide p2,
+5V,U1 (Arduino UNO R3),5V,LCD1 (16x2 I2C),VCC,POWER,Guide p2,I2C 0x27
+RFID_SS_5V,U1 (Arduino UNO R3),D10,LLC1 (Logic Level Conv),TX1_HV,SPI,Task_04.ino RFID_SS 10,
+RFID_SS_3V,LLC1 (Logic Level Conv),TX1_LV,RFID1 (RC522),SDA,SPI,Guide p2,Level-shifted
+RFID_SCK_5V,U1 (Arduino UNO R3),D13,LLC1 (Logic Level Conv),TX2_HV,SPI,Guide p2,
+RFID_SCK_3V,LLC1 (Logic Level Conv),TX2_LV,RFID1 (RC522),SCK,SPI,Guide p2,Level-shifted
+RFID_MOSI_5V,U1 (Arduino UNO R3),D11,LLC1 (Logic Level Conv),RX1_HV,SPI,Guide p2,
+RFID_MOSI_3V,LLC1 (Logic Level Conv),RX1_LV,RFID1 (RC522),MOSI,SPI,Guide p2,Level-shifted
+RFID_RST_5V,U1 (Arduino UNO R3),D9,LLC1 (Logic Level Conv),RX2_HV,SIGNAL,Task_04.ino RFID_RST 9,
+RFID_RST_3V,LLC1 (Logic Level Conv),RX2_LV,RFID1 (RC522),RST,SIGNAL,Guide p2,Level-shifted
+RFID_MISO,RFID1 (RC522),MISO,U1 (Arduino UNO R3),D12,SPI,Guide p2,3.3V MISO->UNO D12
+KP_R1,U1 (Arduino UNO R3),D2,KP1 (4x4 Keypad),R1,SIGNAL,Task_04.ino rowPins,
+KP_R2,U1 (Arduino UNO R3),D3,KP1 (4x4 Keypad),R2,SIGNAL,Task_04.ino rowPins,
+KP_R3,U1 (Arduino UNO R3),D4,KP1 (4x4 Keypad),R3,SIGNAL,Task_04.ino rowPins,
+KP_R4,U1 (Arduino UNO R3),D5,KP1 (4x4 Keypad),R4,SIGNAL,Task_04.ino rowPins,
+KP_C1,U1 (Arduino UNO R3),D6,KP1 (4x4 Keypad),C1,SIGNAL,Task_04.ino colPins,
+KP_C2,U1 (Arduino UNO R3),D7,KP1 (4x4 Keypad),C2,SIGNAL,Task_04.ino colPins,
+KP_C3,U1 (Arduino UNO R3),D8,KP1 (4x4 Keypad),C3,SIGNAL,Task_04.ino colPins,
+KP_C4,U1 (Arduino UNO R3),A2,KP1 (4x4 Keypad),C4,SIGNAL,Task_04.ino colPins,
+FP_TX,FP1 (Fingerprint),TX,U1 (Arduino UNO R3),A0,UART,"Task_04.ino fingerSerial(A0,A1)",
+FP_RX,U1 (Arduino UNO R3),A1,FP1 (Fingerprint),RX,UART,"Task_04.ino fingerSerial(A0,A1)",
+I2C_SDA,U1 (Arduino UNO R3),A4,LCD1 (16x2 I2C),SDA,I2C,Guide p2,
+I2C_SCL,U1 (Arduino UNO R3),A5,LCD1 (16x2 I2C),SCL,I2C,Guide p2,
+SERVO_SIG,U1 (Arduino UNO R3),A3,SRV1 (SG90),PULSE,PWM,Task_04.ino SERVO_PIN=A3,
+5V_SERVO,PS_SERVO (5V Supply),V+,SRV1 (SG90),VCC,POWER,Guide p2,External regulated 5V
+RED_LED_SIG,U1 (Arduino UNO R3),D0,R1 (220 Ohm),pin0,SIGNAL,Task_04.ino RED_LED=0,Disconnect during upload
+RED_LED_A,R1 (220 Ohm),pin1,LED_R,anode,SIGNAL,Guide p2,
+GRN_BUZ_SIG,U1 (Arduino UNO R3),D1,R2 (220 Ohm),pin0,SIGNAL,Task_04.ino GREEN_LED=1,Shared D1; disconnect during upload
+GRN_LED_A,R2 (220 Ohm),pin1,LED_G,anode,SIGNAL,Guide p2,
+GRN_BUZ_SIG,U1 (Arduino UNO R3),D1,R3 (1k Base),pin0,SIGNAL,Task_04.ino BUZZER_PIN=1,Shared D1 transistor drive
+BUZ_BASE,R3 (1k Base),pin1,Q1 (NPN 2N2222),B,SIGNAL,Guide p2,
+5V,U1 (Arduino UNO R3),5V,BUZ1 (Buzzer),pos,POWER,Guide p2,
+BUZ_SW,BUZ1 (Buzzer),neg,Q1 (NPN 2N2222),C,SIGNAL,Guide p2,
+GND,Q1 (NPN 2N2222),E,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,LED_R,cathode,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,LED_G,cathode,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,RFID1 (RC522),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,LLC1 (Logic Level Conv),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,FP1 (Fingerprint),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,LCD1 (16x2 I2C),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,SRV1 (SG90),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p2,
+GND,PS_SERVO (5V Supply),V-,U1 (Arduino UNO R3),GND,GROUND,Guide p2,

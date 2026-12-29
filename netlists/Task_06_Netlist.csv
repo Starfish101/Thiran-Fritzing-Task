@@ -1,0 +1,40 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+5V,U1 (Arduino UNO R3),5V,LDR_TL,pin0,POWER,Guide p3,
+5V,U1 (Arduino UNO R3),5V,LDR_TR,pin0,POWER,Guide p3,
+5V,U1 (Arduino UNO R3),5V,LDR_BL,pin0,POWER,Guide p3,
+5V,U1 (Arduino UNO R3),5V,LDR_BR,pin0,POWER,Guide p3,
+5V,U1 (Arduino UNO R3),5V,INA1 (INA219),VCC,POWER,Guide p3,
+5V,U1 (Arduino UNO R3),5V,LCD1 (16x2 I2C),VCC,POWER,Guide p3,
+LDR_TL_ADC,LDR_TL,pin1,U1 (Arduino UNO R3),A0,ANALOG,Task_06.ino analogRead(A0),
+LDR_TL_ADC,LDR_TL,pin1,R1 (10k),pin0,ANALOG,Guide p3,
+LDR_TR_ADC,LDR_TR,pin1,U1 (Arduino UNO R3),A1,ANALOG,Task_06.ino analogRead(A1),
+LDR_TR_ADC,LDR_TR,pin1,R2 (10k),pin0,ANALOG,Guide p3,
+LDR_BL_ADC,LDR_BL,pin1,U1 (Arduino UNO R3),A2,ANALOG,Task_06.ino analogRead(A2),
+LDR_BL_ADC,LDR_BL,pin1,R3 (10k),pin0,ANALOG,Guide p3,
+LDR_BR_ADC,LDR_BR,pin1,U1 (Arduino UNO R3),A3,ANALOG,Task_06.ino analogRead(A3),
+LDR_BR_ADC,LDR_BR,pin1,R4 (10k),pin0,ANALOG,Guide p3,
+AZ_SIG,U1 (Arduino UNO R3),D9,SRV_AZ (SG90),PULSE,PWM,Task_06.ino azServo.attach(9),
+EL_SIG,U1 (Arduino UNO R3),D10,SRV_EL (SG90),PULSE,PWM,Task_06.ino elServo.attach(10),
+5V_SERVO,PS_SERVO (5V Supply),V+,SRV_AZ (SG90),VCC,POWER,Guide p3,External 5V servo supply
+5V_SERVO,PS_SERVO (5V Supply),V+,SRV_EL (SG90),VCC,POWER,Guide p3,External 5V servo supply
+I2C_SDA,U1 (Arduino UNO R3),A4,INA1 (INA219),SDA,I2C,Guide p3,0x40
+I2C_SDA,U1 (Arduino UNO R3),A4,LCD1 (16x2 I2C),SDA,I2C,Guide p3,0x27
+I2C_SCL,U1 (Arduino UNO R3),A5,INA1 (INA219),SCL,I2C,Guide p3,0x40
+I2C_SCL,U1 (Arduino UNO R3),A5,LCD1 (16x2 I2C),SCL,I2C,Guide p3,0x27
+PV+,SOL1 (Solar Panel),+,SCC1 (Solar Controller),PV+,SOLAR,Guide p3,
+PV-,SOL1 (Solar Panel),-,SCC1 (Solar Controller),PV-,SOLAR,Guide p3,
+BAT+,SCC1 (Solar Controller),BAT+,F1 (Fuse),pin0,POWER,Guide p3,Fused battery branch
+BAT_FUSED+,F1 (Fuse),pin1,BAT1 (Battery),+,POWER,Guide p3,
+BAT-,SCC1 (Solar Controller),BAT-,BAT1 (Battery),-,GROUND,Guide p3,
+LOAD_IN+,SCC1 (Solar Controller),LOAD+,INA1 (INA219),VIN+,POWER,Guide p3,Shunt in series
+LOAD_OUT+,INA1 (INA219),VIN-,LOAD1 (DC Load),+,POWER,Guide p3,
+GND,SCC1 (Solar Controller),LOAD-,LOAD1 (DC Load),-,GROUND,Guide p3,Common reference
+GND,R1 (10k),pin1,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,R2 (10k),pin1,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,R3 (10k),pin1,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,R4 (10k),pin1,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,INA1 (INA219),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,LCD1 (16x2 I2C),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,SRV_AZ (SG90),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,SRV_EL (SG90),GND,U1 (Arduino UNO R3),GND,GROUND,Guide p3,
+GND,PS_SERVO (5V Supply),V-,U1 (Arduino UNO R3),GND,GROUND,Guide p3,

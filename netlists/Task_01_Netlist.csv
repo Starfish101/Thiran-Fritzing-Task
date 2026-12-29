@@ -1,0 +1,27 @@
+NetName,FromPart,FromPin,ToPart,ToPin,SignalType,SourceRef,Notes
+3V3,U1 (ESP32 DevKit V1),3V3,DHT1 (DHT22),VCC,POWER,Task_01.ino / Guide p1,3.3V sensor supply
+3V3,U1 (ESP32 DevKit V1),3V3,R1 (10k Pull-up),pin0,POWER,Guide p1,10k pull-up to 3V3
+DHT22_DATA,U1 (ESP32 DevKit V1),GPIO4,DHT1 (DHT22),DATA,SIGNAL,Task_01.ino #define DHT_PIN 4,
+DHT22_DATA,DHT1 (DHT22),DATA,R1 (10k Pull-up),pin1,SIGNAL,Guide p1,10k pull-up on DATA
+5V_SYS,PS1 (5V Supply),V+,U1 (ESP32 DevKit V1),VIN,POWER,Guide p1,5V supply to VIN
+5V_SYS,PS1 (5V Supply),V+,PIR1 (HC-SR501),VCC,POWER,Guide p1,PIR rated 5V
+5V_SYS,PS1 (5V Supply),V+,REL1 (4-Ch Relay),VCC,POWER,Guide p1,Relay module 5V
+PIR_OUT,PIR1 (HC-SR501),OUT,U1 (ESP32 DevKit V1),GPIO27,SIGNAL,Task_01.ino #define PIR_PIN 27,3.3V-safe PIR output
+3V3,U1 (ESP32 DevKit V1),3V3,LDR1 (Photocell),pin0,POWER,Guide p1,LDR divider top
+LDR_ADC,LDR1 (Photocell),pin1,U1 (ESP32 DevKit V1),GPIO34,ANALOG,Task_01.ino #define LDR_PIN 34,Divider midpoint
+LDR_ADC,LDR1 (Photocell),pin1,R2 (10k Divider),pin0,ANALOG,Guide p1,10k to GND
+GND,R2 (10k Divider),pin1,U1 (ESP32 DevKit V1),GND,GROUND,Guide p1,Common ground
+RELAY_IN1,U1 (ESP32 DevKit V1),GPIO16,REL1 (4-Ch Relay),IN1,SIGNAL,Task_01.ino #define RELAY1 16,Fan control (active-LOW)
+RELAY_IN2,U1 (ESP32 DevKit V1),GPIO17,REL1 (4-Ch Relay),IN2,SIGNAL,Task_01.ino #define RELAY2 17,Lamp control (active-LOW)
+RELAY_IN3,U1 (ESP32 DevKit V1),GPIO18,REL1 (4-Ch Relay),IN3,SIGNAL,Task_01.ino #define RELAY3 18,Spare channel (kept OFF)
+RELAY_IN4,U1 (ESP32 DevKit V1),GPIO19,REL1 (4-Ch Relay),IN4,SIGNAL,Task_01.ino #define RELAY4 19,Spare channel (kept OFF)
+GND,PS1 (5V Supply),V-,U1 (ESP32 DevKit V1),GND,GROUND,Guide p1,Common GND
+GND,DHT1 (DHT22),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p1,Common GND
+GND,PIR1 (HC-SR501),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p1,Common GND
+GND,REL1 (4-Ch Relay),GND,U1 (ESP32 DevKit V1),GND,GROUND,Guide p1,Common GND
+LOAD_V+,PS_LOAD (DC Load Supply),V+,REL1 (4-Ch Relay),COM1,LOAD_PWR,Guide p1,Separate DC load supply
+LOAD_V+,PS_LOAD (DC Load Supply),V+,REL1 (4-Ch Relay),COM2,LOAD_PWR,Guide p1,Separate DC load supply
+FAN_SW,REL1 (4-Ch Relay),NO1,FAN1 (DC Fan),V+,LOAD_SW,Guide p1,Switched fan positive
+LAMP_SW,REL1 (4-Ch Relay),NO2,LAMP1 (DC Lamp),V+,LOAD_SW,Guide p1,Switched lamp positive
+LOAD_GND,FAN1 (DC Fan),V-,PS_LOAD (DC Load Supply),V-,LOAD_GND,Guide p1,Load return
+LOAD_GND,LAMP1 (DC Lamp),V-,PS_LOAD (DC Load Supply),V-,LOAD_GND,Guide p1,Load return
